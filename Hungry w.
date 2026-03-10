@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HungryRewards</title>
+
+<style>
+
+body{
+font-family: Arial, sans-serif;
+margin:0;
+background:#ffffff;
+color:#333;
+}
+
+header{
+background:#FF6B35;
+padding:20px;
+color:white;
+text-align:center;
+}
+
+nav{
+display:flex;
+justify-content:center;
+gap:20px;
+font-weight:bold;
+}
+
+.hero{
+text-align:center;
+padding:80px 20px;
+background:#f7f7f7;
+}
+
+.hero h1{
+font-size:42px;
+margin-bottom:10px;
+}
+
+.hero p{
+font-size:18px;
+max-width:600px;
+margin:auto;
+}
+
+.buttons{
+margin-top:30px;
+}
+
+.buttons a{
+padding:14px 28px;
+margin:10px;
+background:#1F3C88;
+color:white;
+text-decoration:none;
+border-radius:6px;
+font-weight:bold;
+}
+
+.buttons a:hover{
+background:#2ECC71;
+}
+
+.section{
+padding:60px 20px;
+max-width:1000px;
+margin:auto;
+text-align:center;
+}
+
+.steps{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:30px;
+margin-top:40px;
+}
+
+.step{
+width:250px;
+padding:20px;
+background:#fafafa;
+border-radius:10px;
+box-shadow:0px 3px 10px rgba(0,0,0,0.1);
+}
+
+.waitlist{
+background:#1F3C88;
+color:white;
+padding:60px 20px;
+text-align:center;
+}
+
+.waitlist a{
+background:#FF6B35;
+padding:14px 26px;
+color:white;
+text-decoration:none;
+border-radius:6px;
+font-weight:bold;
+}
+
+footer{
+text-align:center;
+padding:30px;
+background:#f2f2f2;
+margin-top:40px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h2>HungryRewards</h2>
+<nav>
+<span>Donate</span>
+<span>Restaurants</span>
+<span>Community</span>
+</nav>
+</header>
+
+<section class="hero">
+
+<h1>Turn Unused Rewards Into Hot Meals</h1>
+
+<p>
+HungryRewards allows people to donate unused restaurant reward points,
+gift cards, and food credits to provide fresh meals for neighbors in need.
+</p>
+
+<p><em>“Fresh & hot food is not just for the rich, it's for the hungry.”</em></p>
+
+<div class="buttons">
+
+<a href="https://forms.gle/YOURFORM1">Donate Now</a>
+
+<a href="https://forms.gle/YOURFORM2">Partner With A Restaurant</a>
+
+<a href="https://forms.gle/YOURFORM3">Join Waitlist</a>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<h2>How It Works</h2>
+
+<div class="steps">
+
+<div class="step">
+<h3>1. Upload Rewards</h3>
+<p>Donate unused restaurant points, dining credits, or e-gift cards.</p>
+</div>
+
+<div class="step">
+<h3>2. Convert to Meals</h3>
+<p>Rewards are used to purchase meals through Uber Eats, DoorDash, or Grubhub.</p>
+</div>
+
+<div class="step">
+<h3>3. Deliver to Neighbors</h3>
+<p>Fresh meals are delivered directly to people in need in local communities.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<h2>Why HungryRewards?</h2>
+
+<p>
+Millions of reward points and restaurant credits expire every year.
+HungryRewards transforms those unused rewards into real meals for people who need them most.
+</p>
+
+</section>
+
+<section class="waitlist">
+
+<h2>Join The HungryRewards Launch</h2>
+
+<p>Be the first to donate rewards and help feed your community.</p>
+
+<br>
+
+<a href="https://forms.gle/YOURFORM3">Join Waitlist</a>
+
+</section>
+
+<footer>
+
+<p>© 2026 HungryRewards</p>
+
+<p>Food delivery powered by Uber Eats, DoorDash, and Grubhub</p>
+
+</footer>
+
+</body>
+</html>
